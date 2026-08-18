@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Troubleshooting — AcmeDB</title>
+  <meta name="last-modified" content="2026-08-11">
+  <style>article{max-width:720px;margin:2rem auto;font-family:sans-serif;line-height:1.6}</style>
+</head>
+<body>
+<article>
+  <h1>Troubleshooting</h1>
+  <h2>Connection refused on port 5432</h2>
+  <p>Ensure the container is running (<code>docker ps</code>). If it exited, run <code>acme admin restart my-cluster</code> and check the logs.</p>
+  <h2>Error PIT-123: quorum lost</h2>
+  <p>This occurs when a majority of nodes are unavailable. Restart the affected node with <code>acme admin restart node-<id></code> and verify recovery via <code>acme admin logs --follow</code>.</p>
+  <h2>Slow queries</h2>
+  <p>Add an index with <code>CREATE INDEX ON events(ts)</code>. Inspect plans with <code>EXPLAIN ANALYZE ...</code>.</p>
+</article>
+</body>
+</html>

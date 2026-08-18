@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AcmeDB — Distributed SQL Documentation</title>
+  <meta name="last-modified" content="2026-08-10">
+  <style>article{max-width:720px;margin:2rem auto;font-family:sans-serif;line-height:1.6}</style>
+</head>
+<body>
+<article>
+  <h1>AcmeDB Documentation</h1>
+  <p>AcmeDB is a distributed SQL database built for modern, globally distributed applications. It offers strong consistency, automatic sharding, and a PostgreSQL-compatible wire protocol.</p>
+  <ul>
+    <li><a href="installation.html">Installation</a></li>
+    <li><a href="query-syntax.html">Query Syntax</a></li>
+    <li><a href="cli-reference.html">CLI Reference</a></li>
+    <li><a href="troubleshooting.html">Troubleshooting</a></li>
+  </ul>
+  <h2>Key concepts</h2>
+  <p>An <strong>instance</strong> is a logical cluster of database nodes. An instance owns one or more <strong>databases</strong>. Databases contain <strong>schemas</strong>, which contain <strong>tables</strong>. Connections are made with <code>acme://HOST:5432/dbname</code>.</p>
+</article>
+</body>
+</html>
